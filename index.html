@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="card">
+        
+        <div class="step active" id="step1">
+            <h1>Hey! 👋</h1>
+            <p>Kaise ho aap?</p>
+            <p>Mujhe aapse 2 minute baat karni hai.</p>
+            <button class="btn" onclick="nextStep(2)">Theek hai, bolo...</button>
+        </div>
+
+        <div class="step" id="step2">
+            <img src="https://media.giphy.com/media/l41lFw057lAJQMwg0/giphy.gif" alt="Thinking" class="gif">
+            <h1>Ek Baat Thi... 🙈</h1>
+            <p>Bohot dinon se soch raha tha ke kahun ya na kahun...</p>
+            <button class="btn" onclick="nextStep(3)">Kya baat hai? 🤔</button>
+        </div>
+
+        <div class="step" id="step3">
+            <img src="https://media.giphy.com/media/3o7TKoWXm3wkO1ocTp/giphy.gif" alt="Romantic Moment" class="gif">
+            <h1>Woh Pal... ❤️</h1>
+            <p>Sach kahun? <strong>Jab tum sath hoti ho, tab wo pal hi alag hota hai.</strong></p>
+            <p>Aisa lagta hai waqt wahin ruk gaya hai.</p>
+            <button class="btn" onclick="nextStep(4)">Haye... 🥺</button>
+        </div>
+
+        <div class="step" id="step4">
+            <h1>Tumhari Smile ✨</h1>
+            <p>Tumhe pata hai? Tumhari smile duniya ki sabse pyari cheez hai.</p>
+            <p>Use dekh kar mera din ban jata hai.</p>
+            <button class="btn" onclick="nextStep(5)">Aww, thank you! 😊</button>
+        </div>
+
+        <div class="step" id="step5">
+            <h1>Dil Ki Baat...</h1>
+            <p>Mujhe lagta hai mujhe pyar ho gaya hai...</p>
+            <p>Kisi bohot special insaan se.</p>
+            <button class="btn" onclick="nextStep(6)">Acha? Kaun hai wo? 😮</button>
+        </div>
+
+        <div class="step" id="step6">
+            <img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" alt="Proposal" class="gif">
+            <h1>Woh Tum Ho! ❤️</h1>
+            <p>Kya tum meri <strong>Girlfriend</strong> banogi?</p>
+            
+            <div class="btn-box">
+                <button class="btn yes-btn" onclick="nextStep(7)">Haan, Banungi! 😍</button>
+                <button class="btn no-btn" id="noBtn" onmouseover="runButton()">Nahi 🌚</button>
+            </div>
+        </div>
+
+        <div class="step" id="step7">
+            <img src="https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif" alt="Success" class="gif">
+            <h1>YAYYY! 💖</h1>
+            <p>I knew it! Love You! 🌹</p>
+            <p class="sub-text">(Screenshot lekar mujhe bhejo abhi!)</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
